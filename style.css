@@ -1,0 +1,30 @@
+/* Reset & basic */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background:#f4f4f4; color:#333; line-height:1.5; padding:20px; }
+.container { max-width:700px; margin:20px auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.1); }
+h1,h2 { margin-bottom:15px; text-align:center; }
+.input-group { margin-bottom:10px; }
+label { display:block; margin-bottom:5px; font-weight:bold; }
+input, select { width:100%; padding:8px; border:1px solid #ccc; border-radius:5px; font-size:16px; }
+button { margin-top:10px; width:100%; padding:10px; background:#007bff; color:#fff; border:none; border-radius:5px; font-size:16px; cursor:pointer; transition:0.3s; }
+button:hover { background:#0056b3; }
+button.calculate { background:#28a745; }
+button.calculate:hover { background:#218838; }
+#currentRates { margin-top:10px; font-weight:bold; text-align:center; }
+
+/* Machine styling */
+.machine { background:#f1f1f1; padding:10px; margin-bottom:10px; border-radius:5px; display:grid; grid-template-columns: 100px 1fr 1fr auto; gap:10px; align-items:center; flex-wrap:wrap; }
+.machine input { padding:5px; border:1px solid #ccc; border-radius:5px; width:100%; }
+.machine button.deleteBtn { background:#ff4d4f; color:#fff; border:none; padding:5px 10px; border-radius:5px; cursor:pointer; }
+.machine button.deleteBtn:hover { background:#d9363e; }
+
+/* Sales summary */
+#salesSummary { margin-top:15px; background:#e6f7ff; padding:10px; border-radius:5px; }
+#salesSummary div { margin-bottom:5px; }
+#totalSale { font-weight:bold; margin-top:10px; }
+
+/* Responsive */
+@media(max-width:600px){
+  .machine { grid-template-columns: 1fr 1fr; }
+  .machine span { grid-column:1 / -1; }
+}
